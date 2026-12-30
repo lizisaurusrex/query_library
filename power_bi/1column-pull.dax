@@ -1,0 +1,11 @@
+EVALUATE
+    SELECTCOLUMNS (
+        INFO.VIEW.COLUMNS (),
+        "Table", [Table],
+        "Column", [Name],
+        "Data Type", [DataType],
+        "Description", [Description]
+    )
+ORDER BY
+    [Table] ASC,
+    [Column] ASC
